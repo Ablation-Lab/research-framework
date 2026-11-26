@@ -13,7 +13,7 @@ New ideas are welcome, but they have to earn their place. Each one is either lin
 5. **Keep the claims ledger honest.** Sort every claim into shown (your own results), expected (hypothesis or published research) or being tested. Never present expected or open (being tested) claims as shown.
 6. **Check in at the checkpoints:** weekly, after new evidence, and before publishing. Update the map and park anything that has drifted.
 
-See [`examples/evolving-review-councils.md`](examples/evolving-review-councils.md) for a filled-in example.
+See [`examples/street-tool-library.md`](examples/street-tool-library.md) for a filled-in example.
 
 ## The research map
 
@@ -54,7 +54,7 @@ flowchart TD
 | File | What it is |
 |---|---|
 | [`TEMPLATE.md`](TEMPLATE.md) | Blank template to copy for each project. |
-| [`examples/evolving-review-councils.md`](examples/evolving-review-councils.md) | Worked example. |
+| [`examples/street-tool-library.md`](examples/street-tool-library.md) | Worked example. |
 | [`LICENSE`](LICENSE) | CC BY 4.0. |
 
 ## Licence
